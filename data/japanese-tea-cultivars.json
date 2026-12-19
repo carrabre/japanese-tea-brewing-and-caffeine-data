@@ -1,0 +1,520 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-19",
+  "license": "CC-BY-4.0",
+  "sourceUrl": "https://www.prefecturestea.com/japanese-tea-cultivars",
+  "rowCount": 22,
+  "cultivars": [
+    {
+      "slug": "yabukita",
+      "name": "Yabukita",
+      "japanese": "やぶきた",
+      "harvestTiming": "mid",
+      "harvest": "Reference (mid-season)",
+      "whereGrown": "Grown nationwide; about two-thirds of Japan's tea area (64% in 2024) and 88% of Shizuoka's",
+      "prefectures": [
+        "Shizuoka",
+        "Kagoshima",
+        "Kyoto",
+        "Mie",
+        "Nara",
+        "Saitama",
+        "Miyazaki"
+      ],
+      "usedFor": "Sencha, along with most other green tea styles",
+      "styles": [
+        "Sencha",
+        "Matcha / Tencha",
+        "Gyokuro"
+      ],
+      "registeredAndLineage": "Selected by Hikosaburo Sugiyama in Shizuoka from about 1887; registered as Cha Norin No. 6 in 1953",
+      "character": "A balanced, classic sencha profile with umami and moderate astringency. It is adaptable and reliable, which made it Japan's standard cultivar.",
+      "sources": [
+        "https://www.myjapanesegreentea.com/yabukita",
+        "https://www.pref.saitama.lg.jp/b0914/chahinsyu.html",
+        "https://www.pref.kyoto.jp/chaken/documents/3-1_breeding.pdf"
+      ]
+    },
+    {
+      "slug": "saemidori",
+      "name": "Saemidori",
+      "japanese": "さえみどり",
+      "harvestTiming": "early",
+      "harvest": "Early",
+      "whereGrown": "Kagoshima, Miyazaki",
+      "prefectures": [
+        "Kagoshima",
+        "Miyazaki",
+        "Saga"
+      ],
+      "usedFor": "Sencha, fukamushi sencha, kabusecha",
+      "styles": [
+        "Sencha",
+        "Gyokuro"
+      ],
+      "registeredAndLineage": "Registered 1991; artificial cross of Yabukita (mother) and Asatsuyu (father)",
+      "character": "Commonly described as bright green with a sweet, mild taste and very low astringency.",
+      "sources": [
+        "https://www.pref.kumamoto.jp/uploaded/attachment/5451.pdf"
+      ]
+    },
+    {
+      "slug": "okumidori",
+      "name": "Okumidori",
+      "japanese": "おくみどり",
+      "harvestTiming": "late",
+      "harvest": "Late",
+      "whereGrown": "Kagoshima, Kyoto",
+      "prefectures": [
+        "Shizuoka",
+        "Kagoshima",
+        "Kyoto",
+        "Kumamoto",
+        "Saga",
+        "Mie",
+        "Nara"
+      ],
+      "usedFor": "Sencha, also tencha/matcha",
+      "styles": [
+        "Sencha",
+        "Matcha / Tencha"
+      ],
+      "registeredAndLineage": "Registered in 1974; bred at the national Tea Research Station in Kanaya, Shizuoka, from Yabukita x Shizuoka native No. 16",
+      "character": "Commonly described as deep green and mild-tasting. It buds late, which helps spread out the harvest.",
+      "sources": [
+        "https://www.pref.mie.lg.jp/fukyuc/hp/31636030337.htm",
+        "https://www.pref.nara.lg.jp/documents/7643/1_1naraken-suisyouhinnsyu.pdf",
+        "https://www.pref.kyoto.jp/chaken/documents/3-1_breeding.pdf"
+      ]
+    },
+    {
+      "slug": "asatsuyu",
+      "name": "Asatsuyu",
+      "japanese": "あさつゆ",
+      "harvestTiming": "mid",
+      "harvest": "Mid-season",
+      "whereGrown": "Mainly southern Kagoshima, with a few producers in Uji",
+      "prefectures": [
+        "Kagoshima",
+        "Kyoto"
+      ],
+      "usedFor": "Sencha",
+      "styles": [
+        "Sencha"
+      ],
+      "registeredAndLineage": "Selected in Tokyo from Uji seed, moved to Kanaya in 1921 and registered in 1953 as Cha Norin No. 2",
+      "character": "Sweet and umami-rich, often called a 'natural gyokuro'. It is sensitive to cold and disease, so plantings are limited.",
+      "sources": [
+        "https://agriknowledge.affrc.go.jp/RN/2039015387.pdf#page=3",
+        "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-15.pdf"
+      ]
+    },
+    {
+      "slug": "yutakamidori",
+      "name": "Yutakamidori",
+      "japanese": "ゆたかみどり",
+      "harvestTiming": "early",
+      "harvest": "Early",
+      "whereGrown": "Southern Kyushu, mainly Kagoshima (about 25% of the prefecture's tea area in 2025)",
+      "prefectures": [
+        "Kagoshima"
+      ],
+      "usedFor": "Sencha, fukamushi sencha",
+      "styles": [
+        "Sencha"
+      ],
+      "registeredAndLineage": "Selected at Kanaya in 1949 as Y-2 from Asatsuyu seedlings. Named Yutakamidori in Kagoshima in 1966.",
+      "character": "High-yielding with weak cold tolerance, which makes it suited to warm southern Kyushu.",
+      "sources": [
+        "https://www.jstage.jst.go.jp/article/cha/2013/115/2013_115_37/_pdf#page=2",
+        "https://www.jstage.jst.go.jp/article/cha1953/2006/102/2006_102_17/_pdf#page=13",
+        "https://www.pref.kumamoto.jp/uploaded/attachment/5451.pdf"
+      ]
+    },
+    {
+      "slug": "sayamakaori",
+      "name": "Sayamakaori",
+      "japanese": "さやまかおり",
+      "harvestTiming": "early",
+      "harvest": "Slightly early",
+      "whereGrown": "Saitama (Sayama)",
+      "prefectures": [
+        "Saitama"
+      ],
+      "usedFor": "Sencha",
+      "styles": [
+        "Sencha"
+      ],
+      "registeredAndLineage": "Registered in 1971 as Cha Norin No. 31; bred by Saitama Prefecture from a Yabukita seedling selection",
+      "character": "Commonly described as aromatic, cold-hardy, and bold in flavor.",
+      "sources": [
+        "https://www.pref.saitama.lg.jp/b0914/saitamaken_cha_hinshu.html",
+        "https://www.pref.saitama.lg.jp/documents/21113/381755.pdf"
+      ]
+    },
+    {
+      "slug": "gokou",
+      "name": "Gokou",
+      "japanese": "ごこう",
+      "harvestTiming": "mid",
+      "harvest": "Mid-late season, about three days after Yabukita in Kyoto",
+      "whereGrown": "Kyoto (Uji area), Fukuoka (Yame)",
+      "prefectures": [
+        "Kyoto"
+      ],
+      "usedFor": "Gyokuro, tencha (matcha)",
+      "styles": [
+        "Gyokuro",
+        "Matcha / Tencha"
+      ],
+      "registeredAndLineage": "Kyoto records this Uji selection as 京研166号 and gives 1954 as its breeding year.",
+      "character": "A shade-grown cultivar for gyokuro and tencha. It is commonly described as creamy, sweet and rich in umami.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8784347",
+        "https://www.myjapanesegreentea.com/gokou",
+        "https://japanesetea.sg/japanese-tea-pedia/cultivars/gokou/"
+      ]
+    },
+    {
+      "slug": "samidori",
+      "name": "Samidori",
+      "japanese": "さみどり",
+      "harvestTiming": "mid",
+      "harvest": "Midseason with a wide picking window",
+      "whereGrown": "Kyoto (Uji); Aichi (Nishio); also some planting in Kagoshima",
+      "prefectures": [
+        "Kyoto",
+        "Kagoshima"
+      ],
+      "usedFor": "Gyokuro, tencha (matcha)",
+      "styles": [
+        "Matcha / Tencha",
+        "Gyokuro"
+      ],
+      "registeredAndLineage": "Masajiro Koyama selected Samidori from Uji tea plants. Kyoto records the former name Koyama No. 69 (小山69号) and the development year 1954.",
+      "character": "Commonly reported to have strong umami and low bitterness when shaded. Not to be confused with Saemidori.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8784347",
+        "https://myjapanesegreentea.com/the-samidori-tea-cultivar",
+        "https://www.pref.kyoto.jp/chaken/mame_ujihinnshu.html"
+      ]
+    },
+    {
+      "slug": "asahi",
+      "name": "Asahi",
+      "japanese": "あさひ",
+      "harvestTiming": "mid",
+      "harvest": "Midseason, close to Yabukita",
+      "whereGrown": "Kyoto (Uji); also some planting in Kagoshima",
+      "prefectures": [
+        "Kyoto",
+        "Kagoshima"
+      ],
+      "usedFor": "Tencha (matcha), gyokuro",
+      "styles": [
+        "Matcha / Tencha",
+        "Gyokuro"
+      ],
+      "registeredAndLineage": "Hirano No. 11, selected from Uji tea plants by Jinnojō Hirano. Kyoto records 1954 as the year of development.",
+      "character": "Commonly described as having a mellow, sweet umami and little astringency when shaded.",
+      "sources": [
+        "https://www.pref.kyoto.jp/chaken/mame_ujihinnshu.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8784347",
+        "https://japanesetea.sg/japanese-tea-pedia/cultivars/asahi/",
+        "https://japan-food.jetro.go.jp/greentea/item/asahi-samidori/index.html"
+      ]
+    },
+    {
+      "slug": "kanayamidori",
+      "name": "Kanayamidori",
+      "japanese": "かなやみどり",
+      "harvestTiming": "late",
+      "harvest": "Late",
+      "whereGrown": "Mainly Shizuoka",
+      "prefectures": [
+        "Shizuoka"
+      ],
+      "usedFor": "Sencha",
+      "styles": [
+        "Sencha"
+      ],
+      "registeredAndLineage": "Bred at the national Tea Research Station (Kanaya, Shizuoka) and registered with MAFF as a superior variety in April 1970. It came from a cross of S6 (a Shizuoka native) with Yabukita.",
+      "character": "High-yielding and cold-tolerant, with quality comparable to Yabukita. A sweet, milky aroma is commonly reported.",
+      "sources": [
+        "https://www.jstage.jst.go.jp/article/cha1953/1971/35/1971_35_23/_article/-char/ja",
+        "https://teaepicure.com/kanayamidori"
+      ]
+    },
+    {
+      "slug": "tsuyuhikari",
+      "name": "Tsuyuhikari",
+      "japanese": "つゆひかり",
+      "harvestTiming": "early",
+      "harvest": "Slightly early (about 2 days before Yabukita)",
+      "whereGrown": "Mainly Shizuoka Prefecture",
+      "prefectures": [
+        "Shizuoka"
+      ],
+      "usedFor": "Sencha",
+      "styles": [
+        "Sencha"
+      ],
+      "registeredAndLineage": "Registered 2003 (No. 11103); bred by Shizuoka Prefecture's tea research center from Shizu 7132 x Asatsuyu",
+      "character": "Known for a bright green liquor and good aroma. Resistant to anthracnose, cold-hardy, and yields more than Yabukita.",
+      "sources": [
+        "https://www.pref.ibaraki.jp/nourinsuisan/santoku/documents/2015cyagijutsujohotsuyuhikari.pdf",
+        "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/044/307/2006ikuseihinsyu.pdf"
+      ]
+    },
+    {
+      "slug": "okuyutaka",
+      "name": "Okuyutaka",
+      "japanese": "おくゆたか",
+      "harvestTiming": "late",
+      "harvest": "Late (about 2 days after Yabukita)",
+      "whereGrown": "Shizuoka, Mie, Kagoshima",
+      "prefectures": [
+        "Shizuoka",
+        "Mie",
+        "Kagoshima"
+      ],
+      "usedFor": "Sencha, kabusecha",
+      "styles": [
+        "Sencha"
+      ],
+      "registeredAndLineage": "Registered 1983; national Tea Research Station (cross made in 1958 at Kanaya, Shizuoka)",
+      "character": "Late-budding cultivar with high yield and full, fruity-sweet aroma.",
+      "sources": [
+        "https://www.myjapanesegreentea.com/?p=16970",
+        "https://agriknowledge.affrc.go.jp/RN/2010890224.pdf"
+      ]
+    },
+    {
+      "slug": "benifuuki",
+      "name": "Benifuuki",
+      "japanese": "べにふうき",
+      "harvestTiming": "mid",
+      "harvest": "For black tea, 1–2 days after Yabukita",
+      "whereGrown": "Mainly Kagoshima; also Shizuoka",
+      "prefectures": [
+        "Kagoshima",
+        "Shizuoka",
+        "Miyazaki",
+        "Kumamoto"
+      ],
+      "usedFor": "Black tea originally; also green tea for its methylated catechin content",
+      "styles": [
+        "Black Tea",
+        "Sencha"
+      ],
+      "registeredAndLineage": "Crossed 1965 at the national tea station in Makurazaki (now NARO); registered 1993 as Cha Norin No. 44; Benihomare x Makura Cd86 (a Darjeeling line)",
+      "character": "High in methylated catechins (EGCG3\"Me), which NARO has researched. Green tea made from it is known for strong bitterness and astringency.",
+      "sources": [
+        "https://www.naro.go.jp/english/laboratory/nfri/benifuuki/index.html",
+        "https://www.affrc.maff.go.jp/docs/hinsyu/pdf/cha9_benihuuki.pdf"
+      ]
+    },
+    {
+      "slug": "benihikari",
+      "name": "Benihikari",
+      "japanese": "べにひかり",
+      "harvestTiming": "mid",
+      "harvest": "Mid-May (medium-late)",
+      "whereGrown": "Kagoshima, Shizuoka, Nara",
+      "prefectures": [
+        "Kagoshima",
+        "Shizuoka",
+        "Nara"
+      ],
+      "usedFor": "Black tea (wakocha)",
+      "styles": [
+        "Black Tea"
+      ],
+      "registeredAndLineage": "Registered 1969 (Norin No. 28); Makurazaki Branch, Tea Research Station; Benikaori (Assam hybrid) x Makura Cn1 (China type)",
+      "character": "Black tea cultivar noted for bright floral aroma, vigor, and cold tolerance.",
+      "sources": [
+        "https://doi.org/10.5979/cha.1970.1",
+        "https://myjapanesegreentea.com/benihikari"
+      ]
+    },
+    {
+      "slug": "minekaori",
+      "name": "Minekaori",
+      "japanese": "みねかおり",
+      "harvestTiming": "mid",
+      "harvest": "Similar to Yabukita (about 1 day later)",
+      "whereGrown": "Miyazaki, Kumamoto, Oita",
+      "prefectures": [
+        "Miyazaki",
+        "Kumamoto"
+      ],
+      "usedFor": "Kamairicha (pan-fired tea); Japanese white tea; sometimes sencha",
+      "styles": [
+        "Kamairicha",
+        "Sencha"
+      ],
+      "registeredAndLineage": "Yabukita x Unkai (parentage confirmed by DNA); registered 1988 according to My Japanese Green Tea",
+      "character": "Grown for kamairicha in Kyushu. In Kumamoto trials it gave a strong kamairicha aroma and high yields once mature.",
+      "sources": [
+        "https://myjapanesegreentea.com/?p=4547",
+        "https://www.pref.kumamoto.jp/uploaded/attachment/5625.pdf"
+      ]
+    },
+    {
+      "slug": "seimei",
+      "name": "Seimei",
+      "japanese": "せいめい",
+      "harvestTiming": "mid",
+      "harvest": "Early–mid May",
+      "whereGrown": "Mainly Kagoshima, also other regions",
+      "prefectures": [
+        "Kagoshima"
+      ],
+      "usedFor": "Tencha/matcha and powdered tea; also sencha and kabusecha",
+      "styles": [
+        "Matcha / Tencha",
+        "Sencha"
+      ],
+      "registeredAndLineage": "Registered 2020 (application filed earlier); bred by NARO Institute of Fruit Tree and Tea Science",
+      "character": "Well suited to shading, with low astringency and vivid color in tencha. Higher yield and better cold-hardiness than Yabukita.",
+      "sources": [
+        "https://www.naro.go.jp/PUBLICITY_REPORT/publication/files/20180301nifts_seimei_tec1.pdf",
+        "https://www.pref.kagoshima.jp/ag11/pop-tech/nenndo/documents/70049_20201106160348-1.pdf"
+      ]
+    },
+    {
+      "slug": "zairai",
+      "name": "Zairai",
+      "japanese": "在来 (ざいらい)",
+      "harvestTiming": "late",
+      "harvest": "Varies by bush and garden",
+      "whereGrown": "Remaining native fields, notably in Uji (Kyoto)",
+      "prefectures": [
+        "Kyoto",
+        "Shizuoka"
+      ],
+      "usedFor": "Sencha, gyokuro and tencha in Kyoto",
+      "styles": [
+        "Sencha",
+        "Gyokuro",
+        "Matcha / Tencha"
+      ],
+      "registeredAndLineage": "Unregistered traditional seed-grown landrace bushes predating clonal selection",
+      "character": "Genetically diverse seed-grown tea plants. Every bush differs, so timing and flavor vary within one field.",
+      "sources": [
+        "https://www.pref.kyoto.jp/chaken/zairai.html",
+        "https://www.pref.kyoto.jp/chaken/documents/3-1_breeding.pdf"
+      ]
+    },
+    {
+      "slug": "takachiho",
+      "name": "Takachiho",
+      "japanese": "たかちほ",
+      "harvestTiming": "late",
+      "harvest": "Mid-May (slightly late)",
+      "whereGrown": "Miyazaki (Gokase, Takachiho), Kumamoto",
+      "prefectures": [
+        "Miyazaki",
+        "Kumamoto"
+      ],
+      "usedFor": "Kamairicha (pan-fired green tea), sencha",
+      "styles": [
+        "Kamairicha",
+        "Sencha"
+      ],
+      "registeredAndLineage": "Registered 1966; selected from Miyazaki native (zairai) stock by Miyazaki Prefecture's agricultural experiment station for kamairicha",
+      "character": "Bred specifically for pan-firing; produces fragrant kamaka roasted-chestnut notes, clear pale-gold liquor, and clean umami.",
+      "sources": [
+        "https://www.mlit.go.jp/tagengo-db/en/H30-01363.html"
+      ]
+    },
+    {
+      "slug": "uji-hikari",
+      "name": "Uji Hikari",
+      "japanese": "うじひかり",
+      "harvestTiming": "mid",
+      "harvest": "Mid-May (medium)",
+      "whereGrown": "Kyoto (Uji), Mie, Shizuoka",
+      "prefectures": [
+        "Kyoto",
+        "Mie",
+        "Shizuoka"
+      ],
+      "usedFor": "Tencha (matcha), gyokuro",
+      "styles": [
+        "Matcha / Tencha",
+        "Gyokuro"
+      ],
+      "registeredAndLineage": "Selected from Kyoto (Uji) landraces (circa 1953, Kyoto Tea Research Institute)",
+      "character": "Prized Kyoto shade-grown cultivar known for vivid emerald color, creamy thickness, and lingering refined umami.",
+      "sources": [
+        "https://www.pref.kyoto.jp/chaken/documents/3-1_breeding.pdf"
+      ]
+    },
+    {
+      "slug": "narino",
+      "name": "Narino",
+      "japanese": "なりの",
+      "harvestTiming": "early",
+      "harvest": "Early–mid May (slightly early)",
+      "whereGrown": "Kyoto (Uji, Wazuka)",
+      "prefectures": [
+        "Kyoto"
+      ],
+      "usedFor": "Tencha (matcha), gyokuro",
+      "styles": [
+        "Matcha / Tencha",
+        "Gyokuro"
+      ],
+      "registeredAndLineage": "Registered 2010; selected by Kyoto Prefectural Tea Research Institute from Uji landraces",
+      "character": "Rare single-origin Kyoto cultivar celebrated for exceptionally high free amino acids, almost zero bitterness, and velvety marine broth richness.",
+      "sources": [
+        "https://www.pref.kyoto.jp/chaken/documents/3-1_breeding.pdf"
+      ]
+    },
+    {
+      "slug": "sakimidori",
+      "name": "Sakimidori",
+      "japanese": "さきみどり",
+      "harvestTiming": "early",
+      "harvest": "Early (about 5–7 days before Yabukita)",
+      "whereGrown": "Miyazaki, Saga (Ureshino), Kagoshima",
+      "prefectures": [
+        "Miyazaki",
+        "Saga",
+        "Kagoshima"
+      ],
+      "usedFor": "Sencha, tamaryokucha, kamairicha",
+      "styles": [
+        "Sencha",
+        "Kamairicha"
+      ],
+      "registeredAndLineage": "Registered 2003; bred at Miyazaki Agricultural Research Institute",
+      "character": "Early-budding, cold-tolerant Kyushu cultivar yielding bright green liquor, gentle floral fragrance, and smooth sweetness.",
+      "sources": [
+        "https://www.pref.kumamoto.jp/uploaded/attachment/5451.pdf"
+      ]
+    },
+    {
+      "slug": "kirari-31",
+      "name": "Kirari 31",
+      "japanese": "きらり31",
+      "harvestTiming": "early",
+      "harvest": "Early (early–mid April in Kagoshima)",
+      "whereGrown": "Kagoshima, Miyazaki",
+      "prefectures": [
+        "Kagoshima",
+        "Miyazaki"
+      ],
+      "usedFor": "Sencha, fukamushi sencha, kabusecha",
+      "styles": [
+        "Sencha"
+      ],
+      "registeredAndLineage": "Registered 2014; bred at Kagoshima Prefectural Institute for Agricultural Development (Saemidori x Sakimidori)",
+      "character": "Vibrant jade color with strong sweet umami and low astringency, prized across southern Kyushu for spring shincha.",
+      "sources": [
+        "https://www.pref.kagoshima.jp/ag06/ochamap.html"
+      ]
+    }
+  ]
+}

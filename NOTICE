@@ -1,0 +1,48 @@
+Japanese Tea Brewing, Caffeine, Cultivar & Matcha Latte Ratio Open Data (v1.0.0)
+
+Source & Reference Attribution Notice (CC BY 4.0):
+
+1. Japan Ministry of Agriculture, Forestry and Fisheries (MAFF) — Caffeine in Foods
+   Reference table for brewed sencha, gyokuro, hojicha, genmaicha, oolong, black tea,
+   and drip coffee caffeine concentrations:
+   https://www.maff.go.jp/j/syouan/seisaku/risk_analysis/priority/hazard_chem/caffeine.html
+
+2. Japan Ministry of Education, Culture, Sports, Science and Technology (MEXT) —
+   Standard Tables of Food Composition in Japan (Food Composition Database):
+   - Matcha powder (Item 16035, 3.2 g caffeine / 100 g = 32 mg / g):
+     https://fooddb.mext.go.jp/details/foodInfo.pl?ITEM_NO=16_16035_7&VIEW_POPUP=1
+   - Brewed bancha & mugicha composition entries:
+     https://fooddb.mext.go.jp/
+
+3. U.S. Department of Agriculture (USDA) — National Nutrient Database for Standard
+   Reference, Release 28 (SR28), Beverages (Group 14):
+   - Brewed coffee, Item 14209 (40 mg / 100 g; ~95 mg per 8 fl oz / 237 g):
+     https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg14.pdf#page=548
+   - Espresso, Item 14210 (212 mg / 100 g; ~127 mg per 2 fl oz / 60 g double shot):
+     https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg14.pdf#page=541
+
+4. Center for Science in the Public Interest (CSPI) — Caffeine Chart:
+   - Cold brew coffee benchmark (~205 mg per 16 fl oz grande):
+     https://cspi.org/article/how-much-caffeine-coffee-tea-soda-and-other-foods
+
+5. U.S. Food & Drug Administration (FDA) — Daily Caffeine Reference:
+   - 400 mg/day reference ceiling cited for most healthy adults:
+     https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much
+
+6. Peer-Reviewed & Japanese Research References Cited in Dataset Metadata:
+   - Matcha caffeine sample range across ten products (17.74–35.01 mg/g):
+     https://doi.org/10.1007/s11130-023-01121-2
+   - Matcha L-theanine measurements across 143 matcha samples:
+     https://www.mdpi.com/2072-6643/10/10/1468
+   - Hojicha L-theanine cup estimate (Unno et al., 2025, Table 3: 3.02 mg/L x 0.2 L)
+   - Japanese tea cultivar lineage, registration, and prefecture records:
+     NARO (National Agriculture and Food Research Organization), Kyoto Prefectural
+     Tea Research Institute, Shizuoka, Kagoshima, Miyazaki, Saitama, Mie, Nara,
+     and Kumamoto agricultural research publications (row-level URLs included in
+     data/japanese-tea-cultivars.csv and data/japanese-tea-cultivars.json).
+
+7. Compiled, verified, and formatted by Prefectures Tea:
+   https://www.prefecturestea.com/japanese-tea-brew-calculator
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+See LICENSE for the full legal text.

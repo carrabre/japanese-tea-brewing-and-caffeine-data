@@ -1,0 +1,18 @@
+{
+  "name": "japanese-tea-brewing-and-caffeine-data",
+  "version": "1.0.0",
+  "description": "Verified Japanese tea brewing parameters, MAFF/MEXT/USDA/CSPI caffeine & L-theanine datasets, cultivar directory, matcha latte scaling ratios, and printable kitchen cheat sheets.",
+  "license": "CC-BY-4.0",
+  "type": "module",
+  "scripts": {
+    "build": "bun run scripts/build-assets.ts",
+    "verify": "bun run scripts/verify-data.ts"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
