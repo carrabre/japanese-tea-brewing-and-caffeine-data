@@ -130,6 +130,8 @@ All interactive tools run free in the browser with no login required:
 - **Japanese Tea Cultivars Directory (22 Cultivars):** [prefecturestea.com/japanese-tea-cultivars](https://www.prefecturestea.com/japanese-tea-cultivars)
 - **Embeddable Brew Calculator Widget:** [prefecturestea.com/embed/brew-calculator](https://www.prefecturestea.com/embed/brew-calculator)
 - **Embeddable Matcha Ratio Widget:** [prefecturestea.com/embed/matcha-calculator](https://www.prefecturestea.com/embed/matcha-calculator)
+- **Daily Caffeine Higher or Lower — Zero-Kanji 5-Round Game:** [prefecturestea.com/daily-caffeine-quiz](https://www.prefecturestea.com/daily-caffeine-quiz)
+- **All 13 Free Tools & Zero-Tracking Embeds:** [prefecturestea.com/japanese-tea-tools](https://www.prefecturestea.com/japanese-tea-tools)
 
 ---
 
