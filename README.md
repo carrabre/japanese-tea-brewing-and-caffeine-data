@@ -66,10 +66,8 @@ All 21 brewing profiles (including Shincha, Koicha, Kamairicha, Tamaryokucha, Ko
 ```python
 import pandas as pd
 
-base = "https://raw.githubusercontent.com/carrabre/japanese-tea-brewing-and-caffeine-data/main/data"
-brewing = pd.read_csv(f"{base}/japanese-tea-brewing.csv")
-caffeine = pd.read_csv(f"{base}/japanese-tea-caffeine.csv")
-lattes = pd.read_csv(f"{base}/matcha-latte-ratios.csv")
+url = "https://raw.githubusercontent.com/carrabre/japanese-tea-brewing-and-caffeine-data/main/data/matcha-latte-ratios.csv"
+lattes = pd.read_csv(url)
 
 # Compare standard 12 oz hot vs. iced matcha lattes
 print(lattes.query("cup_size_fl_oz == 12 and strength == 'standard'")[
