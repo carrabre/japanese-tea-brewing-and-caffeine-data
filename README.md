@@ -11,6 +11,7 @@ Clean, machine-readable CSV & JSON datasets — plus saveable high-DPI PNG and 1
 - **Interactive Brew Timer & Ratio Calculator:** [prefecturestea.com/japanese-tea-brew-calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator)
 - **Interactive Matcha & Latte Ratio Scaler:** [prefecturestea.com/matcha-ratio-calculator](https://www.prefecturestea.com/matcha-ratio-calculator)
 - **Interactive Daily Caffeine Calculator:** [prefecturestea.com/japanese-tea-caffeine-calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator)
+- **Interactive Caffeine Half-Life & Sleep Cutoff Calculator:** [prefecturestea.com/caffeine-half-life-calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)
 
 ---
 
@@ -123,15 +124,15 @@ bun run verify  # Verifies all CSV/JSON row counts, zero NaN/null tokens, PNG di
 
 All interactive tools run free in the browser with no login required:
 
-- **Japanese Tea Brew Calculator & Multi-Steep Timer:** [prefecturestea.com/japanese-tea-brew-calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator)
-- **Matcha & Matcha Latte Ratio Calculator:** [prefecturestea.com/matcha-ratio-calculator](https://www.prefecturestea.com/matcha-ratio-calculator)
-- **Japanese Tea Caffeine Calculator & Daily Log:** [prefecturestea.com/japanese-tea-caffeine-calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator)
+- **Caffeine Half-Life & Sleep Cutoff Calculator:** [prefecturestea.com/caffeine-half-life-calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) · [Embeddable Widget](https://www.prefecturestea.com/embed/caffeine-half-life)
+- **Japanese Tea Caffeine Calculator & Daily Log:** [prefecturestea.com/japanese-tea-caffeine-calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator) · [Embeddable Widget](https://www.prefecturestea.com/embed/caffeine-calculator)
+- **Japanese Tea Brew Calculator & Multi-Steep Timer:** [prefecturestea.com/japanese-tea-brew-calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) · [Embeddable Widget](https://www.prefecturestea.com/embed/brew-calculator)
+- **Matcha & Matcha Latte Ratio Calculator:** [prefecturestea.com/matcha-ratio-calculator](https://www.prefecturestea.com/matcha-ratio-calculator) · [Embeddable Widget](https://www.prefecturestea.com/embed/matcha-calculator)
 - **Compare Japanese Teas Side-by-Side (Flavor, Caffeine & L-Theanine):** [prefecturestea.com/compare-japanese-teas](https://www.prefecturestea.com/compare-japanese-teas)
 - **Japanese Tea Cultivars Directory (22 Cultivars):** [prefecturestea.com/japanese-tea-cultivars](https://www.prefecturestea.com/japanese-tea-cultivars)
-- **Embeddable Brew Calculator Widget:** [prefecturestea.com/embed/brew-calculator](https://www.prefecturestea.com/embed/brew-calculator)
-- **Embeddable Matcha Ratio Widget:** [prefecturestea.com/embed/matcha-calculator](https://www.prefecturestea.com/embed/matcha-calculator)
 - **Daily Caffeine Higher or Lower — Zero-Kanji 5-Round Game:** [prefecturestea.com/daily-caffeine-quiz](https://www.prefecturestea.com/daily-caffeine-quiz)
-- **All 13 Free Tools & Zero-Tracking Embeds:** [prefecturestea.com/japanese-tea-tools](https://www.prefecturestea.com/japanese-tea-tools)
+- **Daily Japan Tea Map Quiz (Guess Today's Mystery Tea Prefecture):** [prefecturestea.com/daily-japan-tea-map-quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz)
+- **All Free Japanese Tea Tools & Zero-Tracking Embeds:** [prefecturestea.com/japanese-tea-tools](https://www.prefecturestea.com/japanese-tea-tools)
 
 ---
 
@@ -139,13 +140,13 @@ All interactive tools run free in the browser with no login required:
 
 | Repository | Format & Deliverables | Interactive Companion |
 | :--- | :--- | :--- |
-| **[`carrabre/japanese-tea-brewing-and-caffeine-data`](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)** *(this repo)* | Brewing, caffeine, cultivar & matcha latte CSV/JSON + kitchen cheat-sheet PNG & PDF | [Brew Calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) · [Matcha Calculator](https://www.prefecturestea.com/matcha-ratio-calculator) |
-| **[`carrabre/japan-tea-regions-geo-data`](https://github.com/carrabre/japan-tea-regions-geo-data)** | 19 verified Japanese tea prefectures as RFC 7946 GeoJSON/CSV/JSON, 14-row Shincha harvest calendar & PNG/PDF atlas (`CC-BY-4.0`, [`v1.0.0`](https://github.com/carrabre/japan-tea-regions-geo-data/releases/tag/v1.0.0)) | [Interactive Tea Map](https://www.prefecturestea.com/japanese-tea-map) |
+| **[`carrabre/japanese-tea-brewing-and-caffeine-data`](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)** *(this repo)* | Verified brewing, caffeine, cultivar & matcha latte CSV/JSON + printable kitchen cheat-sheet PNG & PDF | [Brew Calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) · [Caffeine Calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator) · [Embed Caffeine](https://www.prefecturestea.com/embed/caffeine-calculator) |
+| **[`carrabre/caffeine-half-life-and-sleep-data`](https://github.com/carrabre/caffeine-half-life-and-sleep-data)** | EFSA 2h/4h/8h caffeine half-life decay matrix, 31-drink bedtime cutoff CSV/JSON, Python 3 CLI & PNG/PDF wall chart (`CC-BY-4.0`, [`v1.0.0`](https://github.com/carrabre/caffeine-half-life-and-sleep-data/releases/tag/v1.0.0)) | [Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) · [Embed Half-Life](https://www.prefecturestea.com/embed/caffeine-half-life) |
+| **[`carrabre/japan-tea-regions-geo-data`](https://github.com/carrabre/japan-tea-regions-geo-data)** | 19 verified Japanese tea prefectures as RFC 7946 GeoJSON/CSV/JSON, 14-row Shincha harvest calendar & PNG/PDF atlas (`CC-BY-4.0`, [`v1.0.0`](https://github.com/carrabre/japan-tea-regions-geo-data/releases/tag/v1.0.0)) | [Interactive Tea Map](https://www.prefecturestea.com/japanese-tea-map) · [Daily Map Quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz) · [Embed Map](https://www.prefecturestea.com/embed/japan-tea-map) |
 | **[`carrabre/japanese-tea-production-data`](https://github.com/carrabre/japanese-tea-production-data)** | 100-year MAFF tea production, tencha output, Kyoto price ratios & export CSV/JSON + Colab notebook | [Data Explorer](https://www.prefecturestea.com/data/japanese-tea-production) · [Embed Charts](https://www.prefecturestea.com/embed/tea-production-chart) |
 | **[`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)** | 91-card Japanese tea label kanji Anki deck (`.apkg`) + CSV/TSV/JSON | [Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) · [Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) |
 | **[`carrabre/japan-konbini-tea-pocket-guide`](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** | 13 verified PET bottle teas JSON/CSV + `1080×1920` lock-screen PNG & printable pocket PDF | [Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide) |
-| **[`carrabre/coffee-to-matcha-21-day-taper`](https://github.com/carrabre/coffee-to-matcha-21-day-taper)** | Printable 21-day coffee-to-matcha taper tracker PDF, visual checklist & caffeine CSV | [Switch Planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner) |
-
+| **[`carrabre/coffee-to-matcha-21-day-taper`](https://github.com/carrabre/coffee-to-matcha-21-day-taper)** | Printable 21-day coffee-to-matcha taper tracker PDF, visual checklist & caffeine CSV | [Switch Planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner) · [Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) |
 ---
 
 ## Disclaimer, Sources & License
