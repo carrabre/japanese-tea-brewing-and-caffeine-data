@@ -12,6 +12,9 @@ Clean, machine-readable CSV & JSON datasets — plus saveable high-DPI PNG and 1
 - **Interactive Matcha & Latte Ratio Scaler:** [prefecturestea.com/matcha-ratio-calculator](https://www.prefecturestea.com/matcha-ratio-calculator)
 - **Interactive Daily Caffeine Calculator:** [prefecturestea.com/japanese-tea-caffeine-calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator)
 - **Interactive Caffeine Half-Life & Sleep Cutoff Calculator:** [prefecturestea.com/caffeine-half-life-calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)
+- **Grams to Teaspoons, Tablespoons & Chashaku Scoops Converter:** [prefecturestea.com/japanese-tea-measurement-converter](https://www.prefecturestea.com/japanese-tea-measurement-converter)
+- **Brewing Guide Hub (Temperatures, Ratios, Cold Brew & Gear):** [prefecturestea.com/how-to-brew-japanese-tea](https://www.prefecturestea.com/how-to-brew-japanese-tea)
+- **Caffeine Guide & Matcha Guide:** [prefecturestea.com/japanese-tea-caffeine-guide](https://www.prefecturestea.com/japanese-tea-caffeine-guide) · [prefecturestea.com/japanese-matcha-guide](https://www.prefecturestea.com/japanese-matcha-guide)
 
 ---
 
