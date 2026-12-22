@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Japanese Tea Brewing, Caffeine, Cultivar & Matcha Latte Ratio Open Data"
+message: "If you use these Japanese tea steeping parameters, MAFF/MEXT caffeine tables, cultivar profiles, or matcha latte ratios, please cite Prefectures Tea."
+type: dataset
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com"
+repository-code: "https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data"
+url: "https://www.prefecturestea.com/japanese-tea-brew-calculator"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: "CC-BY-4.0"
+keywords:
+  - japanese-tea
+  - brewing
+  - caffeine
+  - sencha
+  - gyokuro
+  - matcha
+  - cultivars
+  - maff
+  - mext
+  - open-data

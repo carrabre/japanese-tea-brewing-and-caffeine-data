@@ -1,0 +1,80 @@
+{
+  "profile": "tabular-data-package",
+  "name": "japanese-tea-brewing-and-caffeine-data",
+  "title": "Japanese Tea Brewing, Caffeine, Cultivar & Matcha Latte Ratio Open Data",
+  "description": "Verified brewing temperatures, leaf grams, water ratios, and multi-steep times for 21 Japanese teas, plus MAFF/MEXT caffeine benchmarks, 22 tea cultivars, and 36 matcha latte ratio combinations.",
+  "homepage": "https://www.prefecturestea.com/japanese-tea-brew-calculator",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Japan MAFF Caffeine in Foods & Tea Reference",
+      "path": "https://www.maff.go.jp/j/syouan/seisaku/risk_analysis/priority/hazard_chem/caffeine.html"
+    },
+    {
+      "title": "Prefectures Tea Japanese Tea Brew Calculator",
+      "path": "https://www.prefecturestea.com/japanese-tea-brew-calculator"
+    },
+    {
+      "title": "Prefectures Tea Japanese Tea Caffeine Calculator",
+      "path": "https://www.prefecturestea.com/japanese-tea-caffeine-calculator"
+    }
+  ],
+  "resources": [
+    {
+      "name": "japanese-tea-brewing-csv",
+      "path": "data/japanese-tea-brewing.csv",
+      "title": "Steeping ratios, water temperatures, and 1st–3rd steep times for 21 Japanese teas",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "japanese-tea-brewing-json",
+      "path": "data/japanese-tea-brewing.json",
+      "title": "Structured JSON brewing dataset for 21 Japanese teas",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "japanese-tea-caffeine-csv",
+      "path": "data/japanese-tea-caffeine.csv",
+      "title": "MAFF/MEXT/USDA caffeine reference rates for 17 Japanese teas and benchmark coffees",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "japanese-tea-caffeine-json",
+      "path": "data/japanese-tea-caffeine.json",
+      "title": "Structured JSON caffeine dataset for 17 teas and coffees",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "japanese-tea-cultivars-csv",
+      "path": "data/japanese-tea-cultivars.csv",
+      "title": "22 Japanese tea cultivar profiles with lineage, harvest timing, and regions",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "japanese-tea-cultivars-json",
+      "path": "data/japanese-tea-cultivars.json",
+      "title": "Structured JSON cultivar profiles for 22 Japanese tea cultivars",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "matcha-latte-ratios-csv",
+      "path": "data/matcha-latte-ratios.csv",
+      "title": "36 matcha latte and usucha scaling rows by cup size, strength, and milk ratio",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}
