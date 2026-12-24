@@ -15,6 +15,7 @@ Clean, machine-readable CSV & JSON datasets — plus saveable high-DPI PNG and 1
 - **Grams to Teaspoons, Tablespoons & Chashaku Scoops Converter:** [prefecturestea.com/japanese-tea-measurement-converter](https://www.prefecturestea.com/japanese-tea-measurement-converter)
 - **Brewing Guide Hub (Temperatures, Ratios, Cold Brew & Gear):** [prefecturestea.com/how-to-brew-japanese-tea](https://www.prefecturestea.com/how-to-brew-japanese-tea)
 - **Caffeine Guide & Matcha Guide:** [prefecturestea.com/japanese-tea-caffeine-guide](https://www.prefecturestea.com/japanese-tea-caffeine-guide) · [prefecturestea.com/japanese-matcha-guide](https://www.prefecturestea.com/japanese-matcha-guide)
+- **Matcha Tin Price Checker & Hosted MCP Endpoint (no auth):** [prefecturestea.com/matcha-price-checker](https://www.prefecturestea.com/matcha-price-checker) · `https://www.prefecturestea.com/mcp` ([all AI endpoints](https://www.prefecturestea.com/agents))
 
 ---
 
